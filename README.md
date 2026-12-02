@@ -19,7 +19,6 @@ Linux · Proxmox · Ansible · redes y firewalls · monitorización · pentestin
 7. 📌 Created branch `master` in [jaimealberto/pdfcraft-mcp-kit](https://github.com/jaimealberto/pdfcraft-mcp-kit)
 8. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/pdfcraft-mcp-kit/tree/main) in [jaimealberto/pdfcraft-mcp-kit](https://github.com/jaimealberto/pdfcraft-mcp-kit)
 9. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/jaimealberto/tree/main) in [jaimealberto/jaimealberto](https://github.com/jaimealberto/jaimealberto)
-10. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/scripts/tree/main) in [jaimealberto/scripts](https://github.com/jaimealberto/scripts)
 <!--END_SECTION:activity-->
 
 ---
