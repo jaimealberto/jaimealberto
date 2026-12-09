@@ -16,9 +16,6 @@ Linux · Proxmox · Ansible · redes y firewalls · monitorización · pentestin
 4. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/mcp-askpass/tree/main) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
 5. 🗣 Commented on [#1](https://github.com/jaimealberto/mcp-askpass/issues/1#issuecomment-7136941835) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
 6. 🔒 Closed issue [#1](https://github.com/jaimealberto/mcp-askpass/issues/1) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
-7. 📌 Created branch `main` in [jaimealberto/ansible](https://github.com/jaimealberto/ansible)
-8. 📌 Created branch `main` in [jaimealberto/pdfcraft-mcp-kit](https://github.com/jaimealberto/pdfcraft-mcp-kit)
-9. 📌 Created branch `master` in [jaimealberto/pdfcraft-mcp-kit](https://github.com/jaimealberto/pdfcraft-mcp-kit)
 <!--END_SECTION:activity-->
 
 ---
