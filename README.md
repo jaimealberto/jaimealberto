@@ -14,10 +14,11 @@ Linux · Proxmox · Ansible · redes y firewalls · monitorización · pentestin
 2. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/jaimealberto.github.io/tree/main) in [jaimealberto/jaimealberto.github.io](https://github.com/jaimealberto/jaimealberto.github.io)
 3. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/jaimealberto.github.io/tree/main) in [jaimealberto/jaimealberto.github.io](https://github.com/jaimealberto/jaimealberto.github.io)
 4. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/jaimealberto.github.io/tree/main) in [jaimealberto/jaimealberto.github.io](https://github.com/jaimealberto/jaimealberto.github.io)
-5. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/mcp-askpass/tree/main) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
+5. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/jaimealberto.github.io/tree/main) in [jaimealberto/jaimealberto.github.io](https://github.com/jaimealberto/jaimealberto.github.io)
 6. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/mcp-askpass/tree/main) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
-7. 🗣 Commented on [#1](https://github.com/jaimealberto/mcp-askpass/issues/1#issuecomment-7136941835) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
-8. 🔒 Closed issue [#1](https://github.com/jaimealberto/mcp-askpass/issues/1) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
+7. 📌 Pushed 1 commit to [main](https://github.com/jaimealberto/mcp-askpass/tree/main) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
+8. 🗣 Commented on [#1](https://github.com/jaimealberto/mcp-askpass/issues/1#issuecomment-7136941835) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
+9. 🔒 Closed issue [#1](https://github.com/jaimealberto/mcp-askpass/issues/1) in [jaimealberto/mcp-askpass](https://github.com/jaimealberto/mcp-askpass)
 <!--END_SECTION:activity-->
 
 ---
